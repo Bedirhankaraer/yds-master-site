@@ -26,7 +26,7 @@
 <body>
 
 <h1>YDS Master — Gizlilik Politikası</h1>
-<p class="tarih">Son güncelleme: 4 Aralık 2026</p>
+<p class="tarih">Son güncelleme: 10 Aralık 2026</p>
 
 <p>
   YDS Master, yapı denetim firmalarının saha çalışanlarının kullandığı bir iş uygulamasıdır.
@@ -100,7 +100,9 @@
       önerisi için kullanılır. Bu işlem için belge veya okuma sonucu bir OCR
       hizmetine gönderilmez. Otomatik öneri yükleme onayı yerine geçmez.</li>
   <li><strong>Konum:</strong> “İnşaat Bul” özelliğini başlattığınızda, izninizle cihazınızın konumu alınır
-      ve seçtiğiniz mesafe içindeki yapıları bulmak için yalnız cihazınızda işlenir. Cihaz konumu
+      ve seçtiğiniz mesafe içindeki yapıları bulmak için yalnız cihazınızda işlenir. “Rota Oluştur”
+      özelliğinde konum, şantiye turunun ilk durağını seçmek ve durakları sıralamak için yalnız
+      cihazınızda kullanılır. Cihaz konumu
       sunucuya gönderilmez, kalıcı olarak kaydedilmez ve arka planda izlenmez.
       Konum izni vermeden uygulamanın diğer özelliklerini kullanabilirsiniz.
       Yüklenen fotoğraflar, gönderilmeden önce yeniden kodlandığı için EXIF/GPS bilgisi taşımaz.
@@ -126,7 +128,9 @@ cihaz kayıtları ve bildirim tercihleri de silinir.</p>
       Ses ve görünüm telefonunuzun sessiz/Odak ayarlarına bağlıdır.</li>
   <li><strong>Konum:</strong> “İnşaat Bul” düğmesine dokunduğunuzda, daha önce izin
       vermediyseniz uygulamayı kullanırken konum erişimi istenir. Yakındaki yapıları
-      mesafeye göre bulmak için Tam Konum kullanılır. Arka planda konum izni istenmez.
+      mesafeye göre bulmak için Tam Konum kullanılır. “Rota Oluştur” için Yaklaşık Konum da
+      yeterlidir; konum izni yoksa rotanın başlayacağı şantiyeyi kendiniz seçebilirsiniz.
+      Arka planda konum izni istenmez.
       İzni iOS Ayarlar’dan değiştirebilir veya kaldırabilirsiniz. İzin reddedilirse
       yakınlık araması çalışmaz; inşaatları normal YİBF listesinden bulabilirsiniz.</li>
   <li><strong>Anımsatıcılar:</strong> Yalnız “Anımsatıcılara Ekle” işlemini seçtiğinizde
@@ -150,7 +154,10 @@ cihaz kayıtları ve bildirim tercihleri de silinir.</p>
 <h2>4. Verinin nerede tutulduğu ve kimlerle paylaşıldığı</h2>
 <p>
   Cihaz konumu ve uygulamanın oluşturduğu kişisel anımsatıcıya ait yerel kayıt bağlantısı
-  sunucuya gönderilmez. İş kayıtları hizmeti
+  sunucuya gönderilmez. Yarım kalan şantiye turu, sahada bağlantı olmadan da açılabilmesi için
+  yalnız bu cihazda saklanır (iş numaraları, yapı sahibi, idare, yapı koordinatları ve
+  gidildi/atlandı işaretleri); cihaz yedeğine alınmaz, cihaz konumunu içermez, rotayı
+  kapattığınızda veya hesap silme talebinizle birlikte silinir. İş kayıtları hizmeti
   sağlayan sunucularda; kimlik doğrulama bilgileri Supabase altyapısında tutulur. Veriler yalnızca şu durumlarda paylaşılır:
 </p>
 <ul>
